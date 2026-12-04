@@ -1,6 +1,7 @@
 ﻿// Copyright (C) 2017-2025 Antik Mozib. All rights reserved.
 
 using Avalonia;
+using DupeClear.UI;
 using System;
 
 namespace DupeClear.Desktop;

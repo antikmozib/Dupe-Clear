@@ -1,6 +1,6 @@
 ﻿// Copyright (C) 2017-2025 Antik Mozib. All rights reserved.
 
-namespace DupeClear.Models.Serializable;
+namespace DupeClear.Core.Models.Serializable;
 
 public class SerializableSearchDirectory
 {

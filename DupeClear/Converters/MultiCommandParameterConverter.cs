@@ -5,7 +5,7 @@ using System;
 using System.Collections.Generic;
 using System.Globalization;
 
-namespace DupeClear.Converters;
+namespace DupeClear.UI.Converters;
 
 public class MultiCommandParameterConverter : IMultiValueConverter
 {

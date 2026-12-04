@@ -24,6 +24,7 @@
     <PackageReference Include="Xaml.Behaviors.Avalonia" Version="12.1.5" />
   </ItemGroup>
   <ItemGroup>
+    <ProjectReference Include="..\DupeClear.Core\DupeClear.Core.csproj" />
     <ProjectReference Include="..\DupeClear.Native.Linux\DupeClear.Native.Linux.csproj" />
     <ProjectReference Include="..\DupeClear.Native.Windows\DupeClear.Native.Windows.csproj" />
     <ProjectReference Include="..\DupeClear.Native\DupeClear.Native.csproj" />

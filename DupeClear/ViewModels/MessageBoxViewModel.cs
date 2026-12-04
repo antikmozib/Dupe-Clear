@@ -1,13 +1,13 @@
 ﻿// Copyright (C) 2017-2025 Antik Mozib. All rights reserved.
 
 using CommunityToolkit.Mvvm.Input;
-using DupeClear.Models.MessageBox;
+using DupeClear.Core.Models.MessageBox;
 using System;
 using System.Diagnostics;
 using System.Reflection;
 using System.Threading.Tasks;
 
-namespace DupeClear.ViewModels;
+namespace DupeClear.UI.ViewModels;
 
 public partial class MessageBoxViewModel : ViewModelBase
 {

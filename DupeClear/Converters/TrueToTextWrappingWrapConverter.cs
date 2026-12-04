@@ -9,7 +9,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace DupeClear.Converters;
+namespace DupeClear.UI.Converters;
 public class TrueToTextWrappingWrapConverter : IValueConverter
 {
     public bool Inverted { get; set; }

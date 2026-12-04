@@ -6,7 +6,7 @@ using Avalonia.Media;
 using System;
 using System.Globalization;
 
-namespace DupeClear.Converters;
+namespace DupeClear.UI.Converters;
 
 public class DeletedToGreyForegroundConverter : IValueConverter
 {

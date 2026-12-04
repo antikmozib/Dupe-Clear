@@ -1,6 +1,6 @@
 <Application xmlns="https://github.com/avaloniaui"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-             x:Class="DupeClear.App"
+             x:Class="DupeClear.UI.App"
              RequestedThemeVariant="Default">
     <Application.Styles>
         <FluentTheme />
@@ -14,8 +14,8 @@
                 <ResourceInclude Source="/Resources/Colors.axaml" />
                 <ResourceInclude Source="/Resources/FontAwesome.axaml" />
             </ResourceDictionary.MergedDictionaries>
-            <FontFamily x:Key="FontAwesomeSolid">avares://DupeClear/Assets/FontAwesome/Font Awesome 6 Free-Solid-900.otf#Font Awesome 6 Free</FontFamily>
-            <FontFamily x:Key="FontAwesomeRegular">avares://DupeClear/Assets/FontAwesome/Font Awesome 6 Free-Regular-400.otf#Font Awesome 6 Free</FontFamily>
+            <FontFamily x:Key="FontAwesomeSolid">avares://DupeClear.UI/Assets/FontAwesome/Font Awesome 6 Free-Solid-900.otf#Font Awesome 6 Free</FontFamily>
+            <FontFamily x:Key="FontAwesomeRegular">avares://DupeClear.UI/Assets/FontAwesome/Font Awesome 6 Free-Regular-400.otf#Font Awesome 6 Free</FontFamily>
         </ResourceDictionary>
     </Application.Resources>
 </Application>

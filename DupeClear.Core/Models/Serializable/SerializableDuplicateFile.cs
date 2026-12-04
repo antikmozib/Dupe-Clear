@@ -2,7 +2,7 @@
 
 using System;
 
-namespace DupeClear.Models.Serializable;
+namespace DupeClear.Core.Models.Serializable;
 
 public class SerializableDuplicateFile
 {

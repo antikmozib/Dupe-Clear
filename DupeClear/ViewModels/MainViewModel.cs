@@ -5,12 +5,12 @@ using Avalonia.Media.Imaging;
 using Avalonia.Styling;
 using Avalonia.Threading;
 using CommunityToolkit.Mvvm.Input;
-using DupeClear.Helpers;
-using DupeClear.Models;
-using DupeClear.Models.Events;
-using DupeClear.Models.Finder;
-using DupeClear.Models.MessageBox;
-using DupeClear.Models.Serializable;
+using DupeClear.Core.Helpers;
+using DupeClear.Core.Models;
+using DupeClear.Core.Models.Events;
+using DupeClear.Core.Models.Finder;
+using DupeClear.Core.Models.MessageBox;
+using DupeClear.Core.Models.Serializable;
 using DupeClear.Native;
 using EnumsNET;
 using Mozib.AppUpdater;
@@ -32,9 +32,9 @@ using System.Text.Json;
 using System.Threading;
 using System.Threading.Tasks;
 using System.Xml.Serialization;
-using static DupeClear.Helpers.Common;
+using static DupeClear.Core.Helpers.Common;
 
-namespace DupeClear.ViewModels;
+namespace DupeClear.UI.ViewModels;
 
 public partial class MainViewModel : ViewModelBase
 {

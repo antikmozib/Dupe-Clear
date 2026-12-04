@@ -2,7 +2,7 @@
 
 using CommunityToolkit.Mvvm.ComponentModel;
 
-namespace DupeClear.ViewModels;
+namespace DupeClear.UI.ViewModels;
 
 public class ViewModelBase : ObservableObject
 {

@@ -1,11 +1,11 @@
 ﻿// Copyright (C) 2017-2025 Antik Mozib. All rights reserved.
 
-using DupeClear.Helpers;
-using DupeClear.Models.Serializable;
+using DupeClear.Core.Helpers;
+using DupeClear.Core.Models.Serializable;
 using System;
 using System.Collections.Generic;
 
-namespace DupeClear.Models;
+namespace DupeClear.Core.Models;
 
 public class UserData
 {

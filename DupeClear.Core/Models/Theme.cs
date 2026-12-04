@@ -1,6 +1,6 @@
 ﻿// Copyright (C) 2017-2025 Antik Mozib. All rights reserved.
 
-namespace DupeClear.Models;
+namespace DupeClear.Core.Models;
 
 public enum Theme
 {

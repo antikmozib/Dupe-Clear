@@ -1,8 +1,8 @@
 ﻿// Copyright (C) 2017-2025 Antik Mozib. All rights reserved.
 
-using DupeClear.Models;
+using DupeClear.Core.Models;
 
-namespace DupeClear.Helpers;
+namespace DupeClear.Core.Helpers;
 
 public static class Constants
 {

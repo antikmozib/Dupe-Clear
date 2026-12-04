@@ -2,7 +2,7 @@
 
 using System.ComponentModel;
 
-namespace DupeClear.Models;
+namespace DupeClear.Core.Models;
 
 public enum MarkingCriteria
 {

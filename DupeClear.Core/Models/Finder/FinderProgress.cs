@@ -1,6 +1,6 @@
 ﻿// Copyright (C) 2017-2025 Antik Mozib. All rights reserved.
 
-namespace DupeClear.Models.Finder;
+namespace DupeClear.Core.Models.Finder;
 
 public struct FinderProgress
 {

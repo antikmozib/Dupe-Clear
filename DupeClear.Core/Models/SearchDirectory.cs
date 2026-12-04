@@ -5,7 +5,7 @@ using System.ComponentModel;
 using System.IO;
 using System.Runtime.CompilerServices;
 
-namespace DupeClear.Models;
+namespace DupeClear.Core.Models;
 
 public class SearchDirectory : INotifyPropertyChanged
 {

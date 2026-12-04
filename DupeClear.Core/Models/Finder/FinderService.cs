@@ -1,6 +1,6 @@
 ﻿// Copyright (C) 2017-2025 Antik Mozib. All rights reserved.
 
-using DupeClear.Helpers;
+using DupeClear.Core.Helpers;
 using DupeClear.Native;
 using Serilog;
 using System;
@@ -13,7 +13,7 @@ using System.Text.RegularExpressions;
 using System.Threading;
 using System.Threading.Tasks;
 
-namespace DupeClear.Models.Finder;
+namespace DupeClear.Core.Models.Finder;
 
 public class FinderService
 {

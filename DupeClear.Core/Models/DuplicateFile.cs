@@ -1,6 +1,6 @@
 ﻿// Copyright (C) 2017-2025 Antik Mozib. All rights reserved.
 
-using DupeClear.Models.Serializable;
+using DupeClear.Core.Models.Serializable;
 using DupeClear.Native;
 using System;
 using System.ComponentModel;
@@ -8,7 +8,7 @@ using System.IO;
 using System.Runtime.CompilerServices;
 using System.Text.RegularExpressions;
 
-namespace DupeClear.Models;
+namespace DupeClear.Core.Models;
 
 public class DuplicateFile : INotifyPropertyChanged
 {

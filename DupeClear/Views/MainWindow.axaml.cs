@@ -2,7 +2,7 @@
 
 using Avalonia.Controls;
 
-namespace DupeClear.Views;
+namespace DupeClear.UI.Views;
 
 public partial class MainWindow : Window
 {

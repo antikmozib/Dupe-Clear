@@ -2,13 +2,13 @@
 
 using Avalonia;
 using Avalonia.VisualTree;
-using DupeClear.Models.Finder;
+using DupeClear.Core.Models.Finder;
 using System;
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;
 
-namespace DupeClear.Helpers;
+namespace DupeClear.Core.Helpers;
 
 public static class Extensions
 {

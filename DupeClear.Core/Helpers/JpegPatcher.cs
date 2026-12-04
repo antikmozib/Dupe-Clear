@@ -2,7 +2,7 @@
 
 using System.IO;
 
-namespace DupeClear.Helpers;
+namespace DupeClear.Core.Helpers;
 
 public class JpegPatcher
 {

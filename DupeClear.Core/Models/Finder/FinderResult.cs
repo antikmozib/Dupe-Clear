@@ -2,7 +2,7 @@
 
 using System.Collections.Generic;
 
-namespace DupeClear.Models.Finder;
+namespace DupeClear.Core.Models.Finder;
 
 public class FinderResult
 {

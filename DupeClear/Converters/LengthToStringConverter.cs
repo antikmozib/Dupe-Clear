@@ -1,11 +1,11 @@
 ﻿// Copyright (C) 2017-2025 Antik Mozib. All rights reserved.
 
 using Avalonia.Data.Converters;
-using DupeClear.Helpers;
+using DupeClear.Core.Helpers;
 using System;
 using System.Globalization;
 
-namespace DupeClear.Converters;
+namespace DupeClear.UI.Converters;
 
 public class LengthToStringConverter : IValueConverter
 {

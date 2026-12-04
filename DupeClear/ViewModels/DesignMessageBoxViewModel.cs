@@ -1,8 +1,8 @@
 ﻿// Copyright (C) 2017-2025 Antik Mozib. All rights reserved.
 
-using DupeClear.Models.MessageBox;
+using DupeClear.Core.Models.MessageBox;
 
-namespace DupeClear.ViewModels;
+namespace DupeClear.UI.ViewModels;
 
 public class DesignMessageBoxViewModel : MessageBoxViewModel
 {

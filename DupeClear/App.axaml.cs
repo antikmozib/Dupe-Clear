@@ -4,19 +4,19 @@ using Avalonia;
 using Avalonia.Controls.ApplicationLifetimes;
 using Avalonia.Data.Core.Plugins;
 using Avalonia.Markup.Xaml;
-using DupeClear.Helpers;
+using DupeClear.Core.Helpers;
 using DupeClear.Native;
-using DupeClear.ViewModels;
-using DupeClear.Views;
+using DupeClear.UI.ViewModels;
+using DupeClear.UI.Views;
 using Microsoft.Extensions.DependencyInjection;
 using Serilog;
 using System;
 using System.IO;
 using System.Linq;
 using System.Threading.Tasks;
-using static DupeClear.Helpers.Common;
+using static DupeClear.Core.Helpers.Common;
 
-namespace DupeClear;
+namespace DupeClear.UI;
 
 public partial class App : Application
 {
@@ -58,7 +58,7 @@ public partial class App : Application
         var mainViewModel = services.GetRequiredService<MainViewModel>();
         mainView.DataContext = mainViewModel;
 
-        DupeClear.Resources.Resources.Culture = new System.Globalization.CultureInfo("en");
+        DupeClear.UI.Resources.Resources.Culture = new System.Globalization.CultureInfo("en");
 
         if (ApplicationLifetime is IClassicDesktopStyleApplicationLifetime desktop)
         {

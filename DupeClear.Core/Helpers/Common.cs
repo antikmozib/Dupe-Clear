@@ -1,11 +1,11 @@
 ﻿// Copyright (C) 2017-2025 Antik Mozib. All rights reserved.
 
-using DupeClear.Models.Events;
+using DupeClear.Core.Models.Events;
 using System;
 using System.IO;
 using System.Threading.Tasks;
 
-namespace DupeClear.Helpers;
+namespace DupeClear.Core.Helpers;
 
 public static class Common
 {

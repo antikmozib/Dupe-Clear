@@ -6,15 +6,15 @@
              xmlns:i="using:Avalonia.Xaml.Interactivity"
              xmlns:ic="using:Avalonia.Xaml.Interactions.Core"
              xmlns:ie="using:Avalonia.Xaml.Interactions.Events"
-             xmlns:vm="clr-namespace:DupeClear.ViewModels"
-             xmlns:conv="clr-namespace:DupeClear.Converters;assembly=DupeClear"
-             xmlns:models="clr-namespace:DupeClear.Models;assembly=DupeClear"
-             xmlns:res="clr-namespace:DupeClear.Resources;assembly=DupeClear"
+             xmlns:vm="clr-namespace:DupeClear.UI.ViewModels"
+             xmlns:conv="clr-namespace:DupeClear.UI.Converters"
+             xmlns:models="clr-namespace:DupeClear.Core.Models;assembly=DupeClear.Core"
+             xmlns:res="clr-namespace:DupeClear.UI.Resources"
              mc:Ignorable="d"
 			 x:CompileBindings="False"
              d:DesignWidth="900"
              d:DesignHeight="600"
-             x:Class="DupeClear.Views.MainView"
+             x:Class="DupeClear.UI.Views.MainView"
              x:DataType="vm:MainViewModel"
              x:Name="MainUserControl"
              Loaded="UserControl_Loaded"
@@ -116,7 +116,7 @@
                    Width="24"
                    Height="24"
                    RenderOptions.BitmapInterpolationMode="HighQuality"
-                   Source="avares://DupeClear/Assets/Icons/DupeClear.ico" />
+                   Source="avares://DupeClear.UI/Assets/Icons/DupeClear.ico" />
 
             <!--Title-->
             <TextBlock x:Name="AppTitleTextBlock"

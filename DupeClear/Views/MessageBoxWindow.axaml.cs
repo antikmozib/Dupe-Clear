@@ -4,10 +4,10 @@ using Avalonia.Controls;
 using Avalonia.Input;
 using Avalonia.Threading;
 using DupeClear.Native;
-using DupeClear.ViewModels;
+using DupeClear.UI.ViewModels;
 using System.Threading.Tasks;
 
-namespace DupeClear;
+namespace DupeClear.UI;
 
 public partial class MessageBoxWindow : Window
 {

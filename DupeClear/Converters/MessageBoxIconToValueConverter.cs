@@ -1,11 +1,11 @@
 ﻿// Copyright (C) 2017-2025 Antik Mozib. All rights reserved.
 
 using Avalonia.Data.Converters;
-using DupeClear.Models.MessageBox;
+using DupeClear.Core.Models.MessageBox;
 using System;
 using System.Globalization;
 
-namespace DupeClear.Converters;
+namespace DupeClear.UI.Converters;
 
 public class MessageBoxIconToValueConverter : IValueConverter
 {

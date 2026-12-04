@@ -2,7 +2,7 @@
 
 using System;
 
-namespace DupeClear.Models.Finder;
+namespace DupeClear.Core.Models.Finder;
 
 [Flags]
 public enum FinderOption

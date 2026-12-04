@@ -26,6 +26,5 @@
   <ItemGroup>
     <ProjectReference Include="..\DupeClear.Core\DupeClear.Core.csproj" />
     <ProjectReference Include="..\DupeClear.UI\DupeClear.UI.csproj" />
-    <ProjectReference Include="..\DupeClear\DupeClear.UI.csproj" />
   </ItemGroup>
 </Project>

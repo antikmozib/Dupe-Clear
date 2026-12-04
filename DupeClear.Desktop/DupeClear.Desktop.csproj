@@ -9,7 +9,7 @@
     <ApplicationManifest>app.manifest</ApplicationManifest>
     <AvaloniaIncludeApplicationIconAsWindowIcon>false</AvaloniaIncludeApplicationIconAsWindowIcon>
     <ApplicationIcon>DupeClear.ico</ApplicationIcon>
-    <Version>3.2.0-preview</Version>
+    <Version>3.2.0-preview.1</Version>
     <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
     <Copyright>© 2026 Antik Mozib. All rights reserved.</Copyright>
     <Product>Dupe Clear</Product>

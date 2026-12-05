@@ -7,7 +7,7 @@ using System.Text;
 
 namespace DupeClear.UI.Helpers
 {
-    public class Common
+    public static class Common
     {
         public delegate void FindWithinSearchResultsSearchPerformedEventHandler(object? sender, FindWithinSearchResultsSearchPerformedEventArgs e);
     }

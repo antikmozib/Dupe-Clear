@@ -7,7 +7,7 @@
         xmlns:conv="clr-namespace:DupeClear.UI.Converters;assembly=DupeClear.UI"
         xmlns:msgbox="clr-namespace:DupeClear.UI.MessageBox;assembly=DupeClear.UI"
         mc:Ignorable="d"
-        x:Class="DupeClear.UI.MessageBoxWindow"
+        x:Class="DupeClear.UI.Views.MessageBoxWindow"
         x:DataType="vm:MessageBoxViewModel"
         Icon="/Assets/Icons/DupeClear.ico"
         Title="{Binding Title}"

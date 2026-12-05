@@ -7,7 +7,7 @@ using DupeClear.Native;
 using DupeClear.UI.ViewModels;
 using System.Threading.Tasks;
 
-namespace DupeClear.UI;
+namespace DupeClear.UI.Views;
 
 public partial class MessageBoxWindow : Window
 {

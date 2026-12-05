@@ -16,9 +16,9 @@
 
             <!--Start Button-->
             <SolidColorBrush x:Key="AppStartButtonDefaultBackgroundBrush"
-                             Color="#18cd5e" />
+                             Color="#009933" />
             <SolidColorBrush x:Key="AppStartButtonDefaultForegroundBrush"
-                             Color="#08441f" />
+                             Color="#f2faf5" />
 
 			<!--Stop Button-->
 			<SolidColorBrush x:Key="AppStopButtonDefaultBackgroundBrush"
@@ -144,10 +144,10 @@
 				<!--Dark mode-->
                 <ResourceDictionary x:Key="Dark">
                     <!--Start Button-->
-                    <SolidColorBrush x:Key="AppStartButtonBackgroundBrush"
+                    <!--<SolidColorBrush x:Key="AppStartButtonBackgroundBrush"
                                      Color="#10893E" />
                     <SolidColorBrush x:Key="AppStartButtonForegroundBrush"
-                                     Color="#d1fae1" />
+                                     Color="#d1fae1" />-->
 
                     <!--Delete Button-->
                     <SolidColorBrush x:Key="AppDeleteButtonBackgroundBrush"

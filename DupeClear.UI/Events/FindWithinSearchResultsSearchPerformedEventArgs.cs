@@ -6,7 +6,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace DupeClear.Core.Models.Events;
+namespace DupeClear.UI.Events;
 public class FindWithinSearchResultsSearchPerformedEventArgs : EventArgs
 {
     public bool MatchFound { get; }

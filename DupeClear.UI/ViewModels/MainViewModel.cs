@@ -5,11 +5,12 @@ using Avalonia.Media.Imaging;
 using Avalonia.Styling;
 using Avalonia.Threading;
 using CommunityToolkit.Mvvm.Input;
+using DupeClear.Core;
 using DupeClear.Core.Helpers;
 using DupeClear.Core.Models;
-using DupeClear.Core.Models.Events;
+using DupeClear.UI.Events;
 using DupeClear.Core.Models.Finder;
-using DupeClear.Core.Models.MessageBox;
+using DupeClear.UI.MessageBox;
 using DupeClear.Core.Models.Serializable;
 using DupeClear.Native;
 using DupeClear.UI.Helpers;
@@ -34,6 +35,7 @@ using System.Threading;
 using System.Threading.Tasks;
 using System.Xml.Serialization;
 using static DupeClear.Core.Helpers.Common;
+using static DupeClear.UI.Helpers.Common;
 
 namespace DupeClear.UI.ViewModels;
 

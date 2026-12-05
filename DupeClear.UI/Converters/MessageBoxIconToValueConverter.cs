@@ -1,7 +1,7 @@
 ﻿// Copyright (C) 2026 Antik Mozib. All rights reserved.
 
 using Avalonia.Data.Converters;
-using DupeClear.Core.Models.MessageBox;
+using DupeClear.UI.MessageBox;
 using System;
 using System.Globalization;
 

@@ -1,6 +1,6 @@
 ﻿// Copyright (C) 2026 Antik Mozib. All rights reserved.
 
-using DupeClear.Core.Models.MessageBox;
+using DupeClear.UI.MessageBox;
 
 namespace DupeClear.UI.ViewModels;
 

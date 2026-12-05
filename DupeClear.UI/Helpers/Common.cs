@@ -1,0 +1,14 @@
+﻿// Copyright (C) 2027 Antik Mozib. All rights reserved.
+
+using DupeClear.UI.Events;
+using System;
+using System.Collections.Generic;
+using System.Text;
+
+namespace DupeClear.UI.Helpers
+{
+    public class Common
+    {
+        public delegate void FindWithinSearchResultsSearchPerformedEventHandler(object? sender, FindWithinSearchResultsSearchPerformedEventArgs e);
+    }
+}

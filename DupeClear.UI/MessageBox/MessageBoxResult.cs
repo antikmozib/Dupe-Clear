@@ -6,7 +6,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace DupeClear.Core.Models.MessageBox;
+namespace DupeClear.UI.MessageBox;
 public class MessageBoxResult
 {
     /// <summary>

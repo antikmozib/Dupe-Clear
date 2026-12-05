@@ -1,6 +1,5 @@
 ﻿// Copyright (C) 2026 Antik Mozib. All rights reserved.
 
-using DupeClear.Core.Models.Events;
 using System;
 using System.IO;
 using System.Threading.Tasks;
@@ -12,8 +11,6 @@ public static class Common
     public delegate Task<string?> FilePickerDelegate(string? title);
 
     public delegate Task<string?> FileSaverDelegate(string? title, string? fileName);
-
-    public delegate void FindWithinSearchResultsSearchPerformedEventHandler(object? sender, FindWithinSearchResultsSearchPerformedEventArgs e);
 
     public static string GetAppUserDataDirectory()
     {

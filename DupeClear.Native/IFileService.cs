@@ -24,9 +24,9 @@ public interface IFileService
 
     string GetFileDescription(string? fileName);
 
-    Avalonia.Media.Imaging.Bitmap? GetPreview(string? fileName);
+    FileImage? GetPreview(string? fileName);
 
-    Avalonia.Media.Imaging.Bitmap? GetFolderIcon(string? directoryName);
+    FileImage? GetFolderIcon(string? directoryName);
 
-    Avalonia.Media.Imaging.Bitmap? GetFileIcon(string? fileName);
+    FileImage? GetFileIcon(string? fileName);
 }

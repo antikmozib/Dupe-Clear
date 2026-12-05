@@ -1,7 +1,5 @@
 ﻿// Copyright (C) 2026 Antik Mozib. All rights reserved.
 
-using Avalonia;
-using Avalonia.VisualTree;
 using DupeClear.Core.Models.Finder;
 using System;
 using System.Collections.Generic;
@@ -97,90 +95,90 @@ public static class Extensions
         }
     }
 
-    public static T? ParentOfType<T>(this Visual? visual) where T : Visual
-    {
-        if (visual == null)
-        {
-            return null;
-        }
+    // public static T? ParentOfType<T>(this Visual? visual) where T : Visual
+    // {
+    //     if (visual == null)
+    //     {
+    //         return null;
+    //     }
 
-        var parent = visual.GetVisualParent();
+    //     var parent = visual.GetVisualParent();
 
-        if (parent == null)
-        {
-            return null;
-        }
-        else if (parent.GetType() == typeof(T) || parent.GetType().IsSubclassOf(typeof(T)))
-        {
-            return (T)parent;
-        }
-        else
-        {
-            return ParentOfType<T>(parent);
-        }
-    }
+    //     if (parent == null)
+    //     {
+    //         return null;
+    //     }
+    //     else if (parent.GetType() == typeof(T) || parent.GetType().IsSubclassOf(typeof(T)))
+    //     {
+    //         return (T)parent;
+    //     }
+    //     else
+    //     {
+    //         return ParentOfType<T>(parent);
+    //     }
+    // }
 
-    public static IEnumerable<T> ChildrenOfType<T>(this Visual? visual) where T : Visual
-    {
-        List<T> result = [];
+    // public static IEnumerable<T> ChildrenOfType<T>(this Visual? visual) where T : Visual
+    // {
+    //     List<T> result = [];
 
-        if (visual != null)
-        {
-            foreach (var item in visual.GetVisualChildren())
-            {
-                if (item != null)
-                {
-                    if (item.GetType() == typeof(T) || item.GetType().IsSubclassOf(typeof(T)))
-                    {
-                        result.Add((T)item);
-                    }
+    //     if (visual != null)
+    //     {
+    //         foreach (var item in visual.GetVisualChildren())
+    //         {
+    //             if (item != null)
+    //             {
+    //                 if (item.GetType() == typeof(T) || item.GetType().IsSubclassOf(typeof(T)))
+    //                 {
+    //                     result.Add((T)item);
+    //                 }
 
-                    if (item.GetVisualChildren().Any())
-                    {
-                        result.AddRange(ChildrenOfType<T>(item));
-                    }
-                }
-            }
-        }
+    //                 if (item.GetVisualChildren().Any())
+    //                 {
+    //                     result.AddRange(ChildrenOfType<T>(item));
+    //                 }
+    //             }
+    //         }
+    //     }
 
-        return result;
-    }
+    //     return result;
+    // }
 
-    public static Point? GetRelativePosition(this Visual? visual, Visual? relativeTo)
-    {
-        if (visual == null || relativeTo == null)
-        {
-            return null;
-        }
+    // public static Point? GetRelativePosition(this Visual? visual, Visual? relativeTo)
+    // {
+    //     if (visual == null || relativeTo == null)
+    //     {
+    //         return null;
+    //     }
 
-        var x = visual?.Bounds.X;
-        var y = visual?.Bounds.Y;
-        var current = visual;
+    //     var x = visual?.Bounds.X;
+    //     var y = visual?.Bounds.Y;
+    //     var current = visual;
 
-        while (true)
-        {
-            var parent = current.ParentOfType<Visual>();
+    //     while (true)
+    //     {
+    //         var parent = current.ParentOfType<Visual>();
 
-            x += parent?.Bounds.X;
-            y += parent?.Bounds.Y;
+    //         x += parent?.Bounds.X;
+    //         y += parent?.Bounds.Y;
 
-            if (parent == null || parent?.GetType() == relativeTo?.GetType())
-            {
-                break;
-            }
+    //         if (parent == null || parent?.GetType() == relativeTo?.GetType())
+    //         {
+    //             break;
+    //         }
 
-            current = parent;
-        }
+    //         current = parent;
+    //     }
 
-        if (x != null && y != null)
-        {
-            return new Point(x.Value, y.Value);
-        }
-        else
-        {
-            return null;
-        }
-    }
+    //     if (x != null && y != null)
+    //     {
+    //         return new Point(x.Value, y.Value);
+    //     }
+    //     else
+    //     {
+    //         return null;
+    //     }
+    // }
 
     public static Exception? GetInnermostException(this Exception exception)
     {

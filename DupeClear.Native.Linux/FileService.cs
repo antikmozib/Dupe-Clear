@@ -1,6 +1,7 @@
 // Copyright (C) 2026 Antik Mozib. All rights reserved.
 
 using System.Diagnostics;
+using System.Security.Cryptography;
 
 namespace DupeClear.Native.Linux;
 
@@ -105,24 +106,22 @@ public class FileService : IFileService
             : "File";
     }
 
-    public Avalonia.Media.Imaging.Bitmap? GetPreview(string? fileName)
+    public FileImage? GetPreview(string? fileName)
     {
         if (!string.IsNullOrEmpty(fileName))
         {
-            using var fs = File.OpenRead(fileName);
-
-            return new Avalonia.Media.Imaging.Bitmap(fs);
+            return new FileImage($"preview:{fileName}", File.ReadAllBytes(fileName));
         }
 
         return null;
     }
 
-    public Avalonia.Media.Imaging.Bitmap? GetFolderIcon(string? folderName)
+    public FileImage? GetFolderIcon(string? folderName)
     {
         return null;
     }
 
-    public Avalonia.Media.Imaging.Bitmap? GetFileIcon(string? fileName)
+    public FileImage? GetFileIcon(string? fileName)
     {
         return null;
     }

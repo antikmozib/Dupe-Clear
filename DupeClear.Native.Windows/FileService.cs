@@ -15,9 +15,9 @@ namespace DupeClear.Native.Windows
         private const int ThumbnailSize = 256;
         private const string DefaultFileIconKey = "DefaultFileIcon";
 
-        private readonly ConcurrentDictionary<string, string> _fileExtensionsToDescriptions = new ConcurrentDictionary<string, string>();
-        private readonly ConcurrentDictionary<string, Avalonia.Media.Imaging.Bitmap?> _foldersToIcons = new ConcurrentDictionary<string, Avalonia.Media.Imaging.Bitmap?>();
-        private readonly ConcurrentDictionary<string, Avalonia.Media.Imaging.Bitmap?> _fileExtensionsToIcons = new ConcurrentDictionary<string, Avalonia.Media.Imaging.Bitmap?>();
+        private readonly ConcurrentDictionary<string, string> _fileExtensionsToDescriptions = new();
+        private readonly ConcurrentDictionary<string, FileImage?> _foldersToIcons = new();
+        private readonly ConcurrentDictionary<string, FileImage?> _fileExtensionsToIcons = new();
 
         public string RecycleBinLabel { get; } = "Recycle Bin";
 
@@ -99,31 +99,37 @@ namespace DupeClear.Native.Windows
             return "File";
         }
 
-        public Avalonia.Media.Imaging.Bitmap? GetPreview(string? fileName)
+        public FileImage? GetPreview(string? fileName)
         {
             if (!string.IsNullOrEmpty(fileName))
             {
-                var bitmap = PreviewProvider.GetBitmap(
-                    fileName,
-                    ThumbnailSize,
-                    ThumbnailSize,
-                    PreviewOption.BiggerSizeOk | PreviewOption.ThumbnailOnly);
+                var pngContents = PreviewProvider
+                    .GetBitmap(
+                        fileName,
+                        ThumbnailSize,
+                        ThumbnailSize,
+                        PreviewOption.BiggerSizeOk | PreviewOption.ThumbnailOnly)
+                    .ToPng();
 
-                return bitmap.ConvertToAvaloniaImage();
+                return pngContents == null ? null : new FileImage($"preview:{fileName}", pngContents);
             }
 
             return null;
         }
 
-        public Avalonia.Media.Imaging.Bitmap? GetFolderIcon(string? directoryName)
+        public FileImage? GetFolderIcon(string? directoryName)
         {
             if (!string.IsNullOrEmpty(directoryName))
             {
                 _foldersToIcons.TryGetValue(directoryName, out var icon);
                 if (icon == null)
                 {
-                    icon = IconProvider.GetFileIcon(directoryName, true).ConvertToAvaloniaImage();
-                    _foldersToIcons.TryAdd(directoryName, icon);
+                    var pngContents = IconProvider.GetFileIcon(directoryName, true).ToPng();
+                    if (pngContents != null)
+                    {
+                        icon = new FileImage($"folder:{directoryName}", pngContents);
+                        _foldersToIcons.TryAdd(directoryName, icon);
+                    }
                 }
 
                 return icon;
@@ -132,7 +138,7 @@ namespace DupeClear.Native.Windows
             return null;
         }
 
-        public Avalonia.Media.Imaging.Bitmap? GetFileIcon(string? fileName)
+        public FileImage? GetFileIcon(string? fileName)
         {
             if (!string.IsNullOrEmpty(fileName))
             {
@@ -157,8 +163,12 @@ namespace DupeClear.Native.Windows
                 _fileExtensionsToIcons.TryGetValue(key, out var icon);
                 if (icon == null)
                 {
-                    icon = IconProvider.GetFileIcon(fileName).ConvertToAvaloniaImage();
-                    _fileExtensionsToIcons.TryAdd(key, icon);
+                    var pngContents = IconProvider.GetFileIcon(fileName).ToPng();
+                    if (pngContents != null)
+                    {
+                        icon = new FileImage($"file:{fileName}", pngContents);
+                        _fileExtensionsToIcons.TryAdd(key, icon);
+                    }
                 }
 
                 return icon;

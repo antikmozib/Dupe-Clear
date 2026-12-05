@@ -57,7 +57,7 @@ public class SearchDirectory : INotifyPropertyChanged
         }
     }
 
-    public Avalonia.Media.Imaging.Bitmap? FolderIcon => _fileService?.GetFolderIcon(FullName);
+    public FileImage? FolderIcon => _fileService?.GetFolderIcon(FullName);
 
     public SearchDirectory(string fullName, IFileService? fileService = null)
     {

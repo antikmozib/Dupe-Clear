@@ -40,6 +40,7 @@
         <conv:NullToTrueConverter x:Key="NullToFalseConverter"
                                   Inverted="True" />
         <conv:OneTrueToTrueConverter x:Key="OneTrueToTrueConverter" />
+        <conv:FileImageToBitmapConverter x:Key="FileImageToBitmapConverter" />
 
         <system:Int32 x:Key="IntOne">1</system:Int32>
     </UserControl.Resources>
@@ -263,7 +264,7 @@
                                         <Image Grid.Column="2"
                                                Classes="listbox-file-icon"
                                                IsVisible="{Binding FolderIcon, Converter={StaticResource NullToFalseConverter}}"
-                                               Source="{Binding FolderIcon}" />
+                                               Source="{Binding FolderIcon, Converter={StaticResource FileImageToBitmapConverter}}" />
 
                                         <TextBlock Grid.Column="2"
                                                    Classes="icon listbox-file-icon"
@@ -701,7 +702,7 @@
                                            Classes="listbox-file-icon"
                                            VerticalAlignment="Center"
                                            IsVisible="{Binding FolderIcon, Converter={StaticResource NullToFalseConverter}}"
-                                           Source="{Binding FolderIcon}" />
+                                           Source="{Binding FolderIcon, Converter={StaticResource FileImageToBitmapConverter}}" />
 
                                     <TextBlock Grid.Column="2"
                                                Classes="icon listbox-file-icon"
@@ -1430,7 +1431,7 @@
 
                                                     <Image Classes="listbox-file-icon"
                                                            IsVisible="{Binding FileIcon, Converter={StaticResource NullToFalseConverter}}"
-                                                           Source="{Binding FileIcon}" />
+                                                           Source="{Binding FileIcon, Converter={StaticResource FileImageToBitmapConverter}}" />
 
                                                     <TextBlock Classes="icon listbox-file-icon"
                                                                IsVisible="{Binding FileIcon, Converter={StaticResource NullToTrueConverter}}"

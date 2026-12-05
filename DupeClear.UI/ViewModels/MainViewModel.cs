@@ -12,6 +12,7 @@ using DupeClear.Core.Models.Finder;
 using DupeClear.Core.Models.MessageBox;
 using DupeClear.Core.Models.Serializable;
 using DupeClear.Native;
+using DupeClear.UI.Helpers;
 using EnumsNET;
 using Mozib.AppUpdater;
 using Mozib.AppUpdater.Helpers;
@@ -667,7 +668,7 @@ public partial class MainViewModel : ViewModelBase
                 {
                     try
                     {
-                        PreviewImage = _fileService?.GetPreview(value.FullName);
+                        PreviewImage = BitmapHelper.Decode(_fileService?.GetPreview(value.FullName));
                     }
                     catch
                     {

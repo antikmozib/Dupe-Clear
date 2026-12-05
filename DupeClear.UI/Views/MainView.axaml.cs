@@ -10,6 +10,7 @@ using DupeClear.Core.Helpers;
 using DupeClear.Core.Models.Events;
 using DupeClear.Core.Models.MessageBox;
 using DupeClear.Native;
+using DupeClear.UI.Helpers;
 using DupeClear.UI.ViewModels;
 using System;
 using System.Collections.Generic;

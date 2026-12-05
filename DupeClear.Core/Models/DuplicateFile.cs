@@ -18,7 +18,7 @@ public class DuplicateFile : INotifyPropertyChanged
 
     public string? DirectoryName => Path.GetDirectoryName(FullName);
 
-    public Avalonia.Media.Imaging.Bitmap? FileIcon => _fileService?.GetFileIcon(FullName);
+    public FileImage? FileIcon => _fileService?.GetFileIcon(FullName);
 
     public string FullName { get; }
 

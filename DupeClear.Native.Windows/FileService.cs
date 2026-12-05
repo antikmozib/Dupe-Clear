@@ -13,7 +13,6 @@ namespace DupeClear.Native.Windows
     public class FileService : IFileService
     {
         private const int ThumbnailSize = 256;
-        private const string DefaultFileIconKey = "DefaultFileIcon";
 
         private readonly ConcurrentDictionary<string, string> _fileExtensionsToDescriptions = new();
         private readonly ConcurrentDictionary<string, FileImage?> _foldersToIcons = new();
@@ -140,41 +139,49 @@ namespace DupeClear.Native.Windows
 
         public FileImage? GetFileIcon(string? fileName)
         {
-            if (!string.IsNullOrEmpty(fileName))
+            if (string.IsNullOrEmpty(fileName))
             {
-                string key;
-                string ext = Path.GetExtension(fileName);
-                if (ext.Length > 0)
-                {
-                    if (string.Compare(ext, ".exe", true) == 0)
-                    {
-                        key = Path.GetFileName(fileName);
-                    }
-                    else
-                    {
-                        key = ext.ToLower();
-                    }
-                }
-                else
-                {
-                    key = DefaultFileIconKey;
-                }
-
-                _fileExtensionsToIcons.TryGetValue(key, out var icon);
-                if (icon == null)
-                {
-                    var pngContents = IconProvider.GetFileIcon(fileName).ToPng();
-                    if (pngContents != null)
-                    {
-                        icon = new FileImage($"file:{fileName}", pngContents);
-                        _fileExtensionsToIcons.TryAdd(key, icon);
-                    }
-                }
-
-                return icon;
+                return null;
             }
 
-            return null;
+            string key = GenerateFileIconCacheKey(fileName);
+            _fileExtensionsToIcons.TryGetValue(key, out var icon);
+            if (icon == null)
+            {
+                var pngContents = IconProvider.GetFileIcon(fileName).ToPng();
+                if (pngContents != null)
+                {
+                    icon = new FileImage(key, pngContents);
+
+                    return _fileExtensionsToIcons.GetOrAdd(key, icon);
+                }
+            }
+
+            return icon;
+        }
+
+        private static string GenerateFileIconCacheKey(string? fileName)
+        {
+            const string DefaultFileIconKey = "ext:default";
+            if (string.IsNullOrEmpty(fileName))
+            {
+                return DefaultFileIconKey;
+            }
+
+            var fileExt = Path.GetExtension(fileName).ToLower();
+            if (string.IsNullOrEmpty(fileExt))
+            {
+                return DefaultFileIconKey;
+            }
+
+            if (fileExt == ".exe")
+            {
+                return $"ext:{Path.GetFileNameWithoutExtension(fileName)}.exe";
+            }
+            else
+            {
+                return $"ext:{fileExt}";
+            }
         }
     }
 }

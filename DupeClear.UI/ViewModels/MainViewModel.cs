@@ -662,7 +662,7 @@ public partial class MainViewModel : ViewModelBase
             if (_selectedDuplicateFile != value)
             {
                 _selectedDuplicateFile = value;
-
+                PreviewImage?.Dispose();
                 PreviewImage = null;
                 if (value != null && File.Exists(value.FullName))
                 {

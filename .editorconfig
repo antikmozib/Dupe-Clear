@@ -30,7 +30,7 @@ dotnet_search_reference_assemblies = true
 # Organize usings
 dotnet_separate_import_directive_groups = false
 dotnet_sort_system_directives_first = false
-file_header_template = unset
+file_header_template = Copyright (C) 2026 Antik Mozib. All rights reserved.
 
 # this. and Me. preferences
 dotnet_style_qualification_for_event = false

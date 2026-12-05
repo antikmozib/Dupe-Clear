@@ -21,7 +21,7 @@ public class FileImageToBitmapConverter : IValueConverter
             return null;
         }
 
-        return Cache.GetOrAdd(image.CacheKey, _ => BitmapHelper.Decode(image));
+        return Cache.GetOrAdd(image.CacheKey, _ => BitmapDecoder.Decode(image));
     }
 
     public object? ConvertBack(object? value, Type targetType, object? parameter, CultureInfo culture)

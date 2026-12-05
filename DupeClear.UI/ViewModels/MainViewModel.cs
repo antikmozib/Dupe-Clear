@@ -668,7 +668,7 @@ public partial class MainViewModel : ViewModelBase
                 {
                     try
                     {
-                        PreviewImage = BitmapHelper.Decode(_fileService?.GetPreview(value.FullName));
+                        PreviewImage = BitmapDecoder.Decode(_fileService?.GetPreview(value.FullName));
                     }
                     catch
                     {

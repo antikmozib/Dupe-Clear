@@ -6,7 +6,7 @@ using System.IO;
 
 namespace DupeClear.UI.Helpers;
 
-public static class BitmapHelper
+public static class BitmapDecoder
 {
     /// <summary>
     /// Gets the bitmap from the specified FileImage.

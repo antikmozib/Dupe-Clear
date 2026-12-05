@@ -734,6 +734,8 @@ public partial class MainViewModel : ViewModelBase
         SelectedExcludedDirectories.CollectionChanged += SelectedExcludedDirectories_CollectionChanged;
         FindWithinSearchResultsItems.CollectionChanged += FindWithinSearchResultsItems_CollectionChanged;
 
+        SearchCommand.PropertyChanged += SearchCommand_PropertyChanged;
+
         UserData userData;
         if (File.Exists(_userDataFile))
         {
@@ -836,6 +838,7 @@ public partial class MainViewModel : ViewModelBase
             Task.Run(async () => await CheckForUpdatesAsync(true));
         }
     }
+
 
     #endregion // Ctor
 
@@ -993,6 +996,21 @@ public partial class MainViewModel : ViewModelBase
     private void FindWithinSearchResultsItems_CollectionChanged(object? sender, System.Collections.Specialized.NotifyCollectionChangedEventArgs e)
     {
         Dispatcher.UIThread.Invoke(ClearFindWithinSearchResultsItemsCommand.NotifyCanExecuteChanged);
+    }
+
+    private void SearchCommand_PropertyChanged(object? sender, PropertyChangedEventArgs e)
+    {
+        if (e.PropertyName == nameof(SearchCommand.IsRunning))
+        {
+            if (Dispatcher.UIThread.CheckAccess())
+            {
+                OnPropertyChanged(nameof(IsSearching));
+            }
+            else
+            {
+                Dispatcher.UIThread.Post(() => OnPropertyChanged(nameof(IsSearching)));
+            }
+        }
     }
 
     protected void RaiseEvent(EventHandler? handler)

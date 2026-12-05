@@ -20,6 +20,12 @@
             <SolidColorBrush x:Key="AppStartButtonDefaultForegroundBrush"
                              Color="#08441f" />
 
+			<!--Stop Button-->
+			<SolidColorBrush x:Key="AppStopButtonDefaultBackgroundBrush"
+                             Color="#ff0000" />
+			<SolidColorBrush x:Key="AppStopButtonDefaultForegroundBrush"
+                             Color="#fff2f2" />
+
             <!--Cancel Operation Button-->
             <SolidColorBrush x:Key="AppCancelOperationButtonDefaultBackgroundBrush"
                              Color="Transparent"  />
@@ -88,6 +94,12 @@
                     <StaticResource x:Key="AppStartButtonForegroundBrush"
                                     ResourceKey="AppStartButtonDefaultForegroundBrush" />
 
+					<!--Stop Button-->
+					<StaticResource x:Key="AppStopButtonBackgroundBrush"
+                                    ResourceKey="AppStopButtonDefaultBackgroundBrush" />
+					<StaticResource x:Key="AppStopButtonForegroundBrush"
+                                    ResourceKey="AppStopButtonDefaultForegroundBrush" />
+
                     <!--Cancel Operation Button-->
                     <StaticResource x:Key="AppCancelOperationButtonBackgroundBrush"
                                     ResourceKey="AppCancelOperationButtonDefaultBackgroundBrush"  />
@@ -129,6 +141,7 @@
                                     ResourceKey="AppMenuItemIconDisabledDefaultBrush" />
                 </ResourceDictionary>
 
+				<!--Dark mode-->
                 <ResourceDictionary x:Key="Dark">
                     <!--Start Button-->
                     <SolidColorBrush x:Key="AppStartButtonBackgroundBrush"

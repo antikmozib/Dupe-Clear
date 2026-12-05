@@ -637,12 +637,23 @@
 
                         <Border Height="32" />
 
-                        <!--START-->
-                        <Button Background="{DynamicResource AppStartButtonBackgroundBrush}"
-                                Foreground="{DynamicResource AppStartButtonForegroundBrush}"
-                                FontWeight="Bold"
-                                Content="_START"
-                                Command="{Binding SearchCommand}" />
+						<Grid>
+							<!--Start-->
+							<Button Background="{DynamicResource AppStartButtonBackgroundBrush}"
+									Foreground="{DynamicResource AppStartButtonForegroundBrush}"
+									FontWeight="Bold"
+									IsVisible="{Binding IsSearching, Converter={StaticResource BoolToInvertedBoolConverter}}"
+									Content="_START"
+									Command="{Binding SearchCommand}" />
+							
+							<!--Stop-->
+							<Button Background="{DynamicResource AppStopButtonBackgroundBrush}"
+									Foreground="{DynamicResource AppStopButtonForegroundBrush}"
+									FontWeight="Bold"
+									IsVisible="{Binding IsSearching}"
+									Content="_STOP"
+									Command="{Binding CancelOperationCommand}" />
+						</Grid>
                     </StackPanel>
                 </Grid>
             </TabItem>

@@ -118,23 +118,24 @@ namespace DupeClear.Native.Windows
 
         public FileImage? GetFolderIcon(string? directoryName)
         {
-            if (!string.IsNullOrEmpty(directoryName))
+            if (string.IsNullOrEmpty(directoryName))
             {
-                _foldersToIcons.TryGetValue(directoryName, out var icon);
-                if (icon == null)
-                {
-                    var pngContents = IconProvider.GetFileIcon(directoryName, true).ToPng();
-                    if (pngContents != null)
-                    {
-                        icon = new FileImage($"folder:{directoryName}", pngContents);
-                        _foldersToIcons.TryAdd(directoryName, icon);
-                    }
-                }
-
-                return icon;
+                return null;
             }
 
-            return null;
+            string key = $"folder:{directoryName}";
+            _foldersToIcons.TryGetValue(key, out var icon);
+            if (icon == null)
+            {
+                var pngContents = IconProvider.GetFileIcon(directoryName, true).ToPng();
+                if (pngContents != null)
+                {
+                    icon = new FileImage(key, pngContents);
+                    return _foldersToIcons.GetOrAdd(key, icon);
+                }
+            }
+
+            return icon;
         }
 
         public FileImage? GetFileIcon(string? fileName)

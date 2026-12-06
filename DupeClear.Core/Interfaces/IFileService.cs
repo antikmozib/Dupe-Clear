@@ -1,4 +1,4 @@
-﻿// Copyright (C) 2027 Antik Mozib. All rights reserved.
+﻿// Copyright (C) 2026 Antik Mozib. All rights reserved.
 
 using DupeClear.Core.Models;
 

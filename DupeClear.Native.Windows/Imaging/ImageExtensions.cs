@@ -3,7 +3,7 @@
 using System.Drawing.Imaging;
 using System.Runtime.Versioning;
 
-namespace DupeClear.Native.Windows.ImageService;
+namespace DupeClear.Native.Windows.Imaging;
 
 [SupportedOSPlatform("windows")]
 internal static class ImageExtensions

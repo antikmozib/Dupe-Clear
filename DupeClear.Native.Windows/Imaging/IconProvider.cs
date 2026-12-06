@@ -1,11 +1,10 @@
 ﻿// Copyright (C) 2027 Antik Mozib. All rights reserved.
 
-using DupeClear.Native.Windows.Libraries;
-using System.Reflection;
+using DupeClear.Native.Windows.Interop;
 using System.Runtime.InteropServices;
 using System.Runtime.Versioning;
 
-namespace DupeClear.Native.Windows.ImageService;
+namespace DupeClear.Native.Windows.Imaging;
 
 [SupportedOSPlatform("windows")]
 internal static class IconProvider

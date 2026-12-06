@@ -2,7 +2,7 @@
 
 using System.Runtime.InteropServices;
 
-namespace DupeClear.Native.Windows.Libraries;
+namespace DupeClear.Native.Windows.Interop;
 
 internal static class Msvcrt
 {

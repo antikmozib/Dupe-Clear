@@ -1,6 +1,6 @@
 ﻿// Copyright (C) 2027 Antik Mozib. All rights reserved.
 
-namespace DupeClear.Native.Windows.ImageService;
+namespace DupeClear.Native.Windows.Interop;
 
 [Flags]
 internal enum PreviewOption

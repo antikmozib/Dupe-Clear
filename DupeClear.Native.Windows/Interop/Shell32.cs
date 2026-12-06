@@ -1,9 +1,8 @@
 ﻿// Copyright (C) 2027 Antik Mozib. All rights reserved.
 
 using System.Runtime.InteropServices;
-using static DupeClear.Native.Windows.ImageService.PreviewProvider;
 
-namespace DupeClear.Native.Windows.Libraries;
+namespace DupeClear.Native.Windows.Interop;
 
 internal static class Shell32
 {
@@ -17,22 +16,6 @@ internal static class Shell32
         public string szDisplayName;
         [MarshalAs(UnmanagedType.ByValTStr, SizeConst = 80)]
         public string szTypeName;
-    }
-
-    [StructLayout(LayoutKind.Sequential, CharSet = CharSet.Auto)]
-    public struct SHFILEOPSTRUCT
-    {
-        public IntPtr hwnd;
-        public FILEOP_FUNC_FLAGS wFunc;
-        [MarshalAs(UnmanagedType.LPTStr)]
-        public string pFrom;
-        [MarshalAs(UnmanagedType.LPTStr)]
-        public string pTo;
-        public FILEOP_FLAGS fFlags;
-        public bool fAnyOperationsAborted;
-        public IntPtr hNameMappings;
-        [MarshalAs(UnmanagedType.LPTStr)]
-        public string lpszProgressTitle;
     }
 
     [Flags]
@@ -58,35 +41,6 @@ internal static class Shell32
         SHGFI_OVERLAYINDEX = 0x000000040
     }
 
-    [Flags]
-    public enum FILEOP_FLAGS : uint
-    {
-        FOF_MULTIDESTFILES = 0x1,
-        FOF_CONFIRMMOUSE = 0x2,
-        FOF_SILENT = 0x4,
-        FOF_RENAMEONCOLLISION = 0x8,
-        FOF_NOCONFIRMATION = 0x10,
-        FOF_WANTMAPPINGHANDLE = 0x20,
-        FOF_ALLOWUNDO = 0x40,
-        FOF_FILESONLY = 0x80,
-        FOF_SIMPLEPROGRESS = 0x100,
-        FOF_NOCONFIRMMKDIR = 0x200,
-        FOF_NOERRORUI = 0x400,
-        FOF_NOCOPYSECURITYATTRIBS = 0x800,
-        FOF_NORECURSION = 0x1000,
-        FOF_NO_CONNECTED_ELEMENTS = 0x2000,
-        FOF_WANTNUKEWARNING = 0x4000,
-        FOF_NORECURSEREPARSE = 0x8000
-    }
-
-    public enum FILEOP_FUNC_FLAGS : uint
-    {
-        FO_MOVE = 0x1,
-        FO_COPY = 0x2,
-        FO_DELETE = 0x3,
-        FO_RENAME = 0x4
-    }
-
     public const uint FILE_ATTRIBUTE_DIRECTORY = 0x00000010;
     public const uint FILE_ATTRIBUTE_NORMAL = 0x00000080;
 
@@ -96,6 +50,5 @@ internal static class Shell32
     [DllImport("shell32.dll", CharSet = CharSet.Unicode, SetLastError = true)]
     public static extern int SHCreateItemFromParsingName([MarshalAs(UnmanagedType.LPWStr)] string pszPath, IntPtr pbc, ref Guid riid, [MarshalAs(UnmanagedType.Interface)] out IShellItem ppv);
 
-    [DllImport("shell32.dll", CharSet = CharSet.Auto, SetLastError = true, ThrowOnUnmappableChar = true)]
-    public static extern int SHFileOperation(ref SHFILEOPSTRUCT lpFileOp);
+
 }

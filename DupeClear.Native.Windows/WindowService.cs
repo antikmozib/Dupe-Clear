@@ -1,6 +1,6 @@
 ﻿// Copyright (C) 2026 Antik Mozib. All rights reserved.
 
-using static DupeClear.Native.Windows.Libraries.User32;
+using static DupeClear.Native.Windows.Interop.User32;
 
 namespace DupeClear.Native.Windows;
 

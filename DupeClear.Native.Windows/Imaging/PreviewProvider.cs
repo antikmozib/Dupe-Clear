@@ -1,96 +1,15 @@
 ﻿// Copyright (C) 2027 Antik Mozib. All rights reserved.
 
-using DupeClear.Native.Windows.Libraries;
+using DupeClear.Native.Windows.Interop;
 using System.Runtime.InteropServices;
 using System.Runtime.Versioning;
 
-namespace DupeClear.Native.Windows.ImageService;
+namespace DupeClear.Native.Windows.Imaging;
 
 [SupportedOSPlatform("windows")]
 internal static class PreviewProvider
 {
-    #region Interfaces
-
-    [ComImport]
-    [InterfaceType(ComInterfaceType.InterfaceIsIUnknown)]
-    [Guid("43826d1e-e718-42ee-bc55-a1e261c37bfe")]
-    public interface IShellItem
-    {
-        void BindToHandler(
-            IntPtr pbc,
-            [MarshalAs(UnmanagedType.LPStruct)] Guid bhid,
-            [MarshalAs(UnmanagedType.LPStruct)] Guid riid,
-            out IntPtr ppv);
-
-        void GetParent(out IShellItem ppsi);
-
-        void GetDisplayName(SIGDN sigdnName, out IntPtr ppszName);
-
-        void GetAttributes(uint sfgaoMask, out uint psfgaoAttribs);
-
-        void Compare(IShellItem psi, uint hint, out int piOrder);
-    }
-
-    [ComImport]
-    [Guid("bcc18b79-ba16-442f-80c4-8a59c30c463b")]
-    [InterfaceType(ComInterfaceType.InterfaceIsIUnknown)]
-    private interface IShellItemImageFactory
-    {
-        [PreserveSig]
-        HResult GetImage(
-            [In, MarshalAs(UnmanagedType.Struct)] NativeSize size,
-            [In] PreviewOption flags,
-            [Out] out IntPtr phbm);
-    }
-
-    #endregion // Interfaces
-
-    #region Enums
-
-    public enum SIGDN : uint
-    {
-        NORMALDISPLAY = 0,
-        PARENTRELATIVEPARSING = 0x80018001,
-        PARENTRELATIVEFORADDRESSBAR = 0x8001c001,
-        DESKTOPABSOLUTEPARSING = 0x80028000,
-        PARENTRELATIVEEDITING = 0x80031001,
-        DESKTOPABSOLUTEEDITING = 0x8004c000,
-        FILESYSPATH = 0x80058000,
-        URL = 0x80068000
-    }
-
-    private enum HResult
-    {
-        Ok = 0x0000,
-        False = 0x0001,
-        InvalidArguments = unchecked((int)0x80070057),
-        OutOfMemory = unchecked((int)0x8007000E),
-        NoInterface = unchecked((int)0x80004002),
-        Fail = unchecked((int)0x80004005),
-        ElementNotFound = unchecked((int)0x80070490),
-        TypeElementNotFound = unchecked((int)0x8002802B),
-        NoObject = unchecked((int)0x800401E5),
-        Win32ErrorCanceled = 1223,
-        Canceled = unchecked((int)0x800704C7),
-        ResourceInUse = unchecked((int)0x800700AA),
-        AccessDenied = unchecked((int)0x80030005)
-    }
-
-    #endregion // Enums
-
-    #region Structs
-
-    [StructLayout(LayoutKind.Sequential)]
-    private struct NativeSize
-    {
-        public int Width { get; set; }
-
-        public int Height { get; set; }
-    }
-
-    #endregion // Structs
-
-    #region public Members
+    #region Public Members
 
     public static System.Drawing.Bitmap? GetBitmap(string fileName, int width, int height, PreviewOption options)
     {
@@ -110,7 +29,7 @@ internal static class PreviewProvider
         return null;
     }
 
-    #endregion // public Members
+    #endregion // Public Members
 
     #region Private Members
 

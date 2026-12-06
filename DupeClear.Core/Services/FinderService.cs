@@ -15,7 +15,7 @@ using System.Text.RegularExpressions;
 using System.Threading;
 using System.Threading.Tasks;
 
-namespace DupeClear.Core;
+namespace DupeClear.Core.Services;
 
 public class FinderService
 {

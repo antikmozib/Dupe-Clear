@@ -16,6 +16,10 @@ internal static class User32
     public const int SWP_NOZORDER = 0x0004;
     public const int SWP_FRAMECHANGED = 0x0020;
     public const int WM_SETICON = 0x0080;
+    public const uint WM_SYSCOMMAND = 0x0112;
+    public const uint SC_CLOSE = 0xF060;
+    public const uint MF_BYCOMMAND = 0x0000;
+    public const uint MF_ENABLED = 0x0000;
 
     public struct RECT
     {
@@ -45,6 +49,9 @@ internal static class User32
 
     [DllImport("user32.dll")]
     public static extern IntPtr GetSystemMenu(IntPtr hWnd, bool bRevert);
+
+    [DllImport("user32.dll")]
+    public static extern int EnableMenuItem(IntPtr hMenu, uint uIDEnableItem, uint uEnable);
 
     [DllImport("user32.dll")]
     public static extern int DestroyIcon(IntPtr hIcon);

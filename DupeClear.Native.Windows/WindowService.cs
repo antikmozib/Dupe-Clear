@@ -25,6 +25,7 @@ public class WindowService : IWindowService
     public void ShowContextMenu(IntPtr hWnd, int offsetX = 0, int offsetY = 0)
     {
         var hMenu = GetSystemMenu(hWnd, false);
+        EnableMenuItem(hMenu, SC_CLOSE, MF_BYCOMMAND | MF_ENABLED);
         GetWindowRect(hWnd, out var position);
         int cmd = TrackPopupMenu(
             hMenu, 0x100,
@@ -36,7 +37,7 @@ public class WindowService : IWindowService
 
         if (cmd > 0)
         {
-            SendMessage(hWnd, 0x112, cmd, IntPtr.Zero);
+            SendMessage(hWnd, WM_SYSCOMMAND, cmd, IntPtr.Zero);
         }
     }
 }

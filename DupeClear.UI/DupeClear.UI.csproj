@@ -26,7 +26,6 @@
     <ProjectReference Include="..\DupeClear.Core\DupeClear.Core.csproj" />
     <ProjectReference Include="..\DupeClear.Native.Linux\DupeClear.Native.Linux.csproj" />
     <ProjectReference Include="..\DupeClear.Native.Windows\DupeClear.Native.Windows.csproj" />
-    <ProjectReference Include="..\DupeClear.Native\DupeClear.Native.csproj" />
   </ItemGroup>
   <ItemGroup>
     <Reference Include="AppUpdater">

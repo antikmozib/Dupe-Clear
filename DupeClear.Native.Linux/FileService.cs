@@ -1,7 +1,8 @@
 // Copyright (C) 2026 Antik Mozib. All rights reserved.
 
+using DupeClear.Core.Interfaces;
+using DupeClear.Core.Models;
 using System.Diagnostics;
-using System.Security.Cryptography;
 
 namespace DupeClear.Native.Linux;
 

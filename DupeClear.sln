@@ -9,8 +9,6 @@ Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "DupeClear.Desktop", "DupeCl
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DupeClear.Core", "DupeClear.Core\DupeClear.Core.csproj", "{10A61FA9-C45D-4857-B3CE-99767DE70C7B}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DupeClear.Native", "DupeClear.Native\DupeClear.Native.csproj", "{D49FF0FC-D438-FBE7-D06E-1E9EF6927750}"
-EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DupeClear.Native.Windows", "DupeClear.Native.Windows\DupeClear.Native.Windows.csproj", "{341E1447-F714-3C0C-7A59-FBCF4C5D0083}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DupeClear.Native.Linux", "DupeClear.Native.Linux\DupeClear.Native.Linux.csproj", "{EADD8026-6989-2A49-E844-E27FB19234CF}"
@@ -38,10 +36,6 @@ Global
 		{10A61FA9-C45D-4857-B3CE-99767DE70C7B}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{10A61FA9-C45D-4857-B3CE-99767DE70C7B}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{10A61FA9-C45D-4857-B3CE-99767DE70C7B}.Release|Any CPU.Build.0 = Release|Any CPU
-		{D49FF0FC-D438-FBE7-D06E-1E9EF6927750}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{D49FF0FC-D438-FBE7-D06E-1E9EF6927750}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{D49FF0FC-D438-FBE7-D06E-1E9EF6927750}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{D49FF0FC-D438-FBE7-D06E-1E9EF6927750}.Release|Any CPU.Build.0 = Release|Any CPU
 		{341E1447-F714-3C0C-7A59-FBCF4C5D0083}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{341E1447-F714-3C0C-7A59-FBCF4C5D0083}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{341E1447-F714-3C0C-7A59-FBCF4C5D0083}.Release|Any CPU.ActiveCfg = Release|Any CPU

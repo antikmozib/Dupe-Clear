@@ -1,6 +1,6 @@
 ﻿// Copyright (C) 2027 Antik Mozib. All rights reserved.
 
-namespace DupeClear.Native;
+namespace DupeClear.Core.Interfaces;
 
 public interface IWindowService
 {

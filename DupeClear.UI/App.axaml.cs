@@ -2,10 +2,8 @@
 
 using Avalonia;
 using Avalonia.Controls.ApplicationLifetimes;
-using Avalonia.Data.Core.Plugins;
 using Avalonia.Markup.Xaml;
-using DupeClear.Core.Helpers;
-using DupeClear.Native;
+using DupeClear.Core.Interfaces;
 using DupeClear.UI.ViewModels;
 using DupeClear.UI.Views;
 using Microsoft.Extensions.DependencyInjection;

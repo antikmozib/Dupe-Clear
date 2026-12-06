@@ -1,19 +1,13 @@
 ﻿// Copyright (C) 2027 Antik Mozib. All rights reserved.
 
 using DupeClear.Core.Helpers;
+using DupeClear.Core.Interfaces;
 using DupeClear.Core.Models;
 using DupeClear.Core.Models.Finder;
-using DupeClear.Native;
 using Serilog;
-using System;
-using System.Collections.Generic;
 using System.Diagnostics;
-using System.IO;
-using System.Linq;
 using System.Security.Cryptography;
 using System.Text.RegularExpressions;
-using System.Threading;
-using System.Threading.Tasks;
 
 namespace DupeClear.Core.Services;
 

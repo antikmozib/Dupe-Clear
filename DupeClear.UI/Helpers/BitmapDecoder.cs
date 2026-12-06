@@ -1,7 +1,7 @@
 // Copyright (C) 2027 Antik Mozib. All rights reserved.
 
 using Avalonia.Media.Imaging;
-using DupeClear.Native;
+using DupeClear.Core.Models;
 using System.IO;
 
 namespace DupeClear.UI.Helpers;

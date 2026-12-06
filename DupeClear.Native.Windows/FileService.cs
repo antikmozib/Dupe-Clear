@@ -1,7 +1,9 @@
 ﻿// Copyright (C) 2026 Antik Mozib. All rights reserved.
 
-using DupeClear.Native.Windows.Interop;
+using DupeClear.Core.Interfaces;
+using DupeClear.Core.Models;
 using DupeClear.Native.Windows.Imaging;
+using DupeClear.Native.Windows.Interop;
 using System.Collections.Concurrent;
 using System.Diagnostics;
 using System.Runtime.InteropServices;

@@ -1,6 +1,8 @@
 ﻿// Copyright (C) 2027 Antik Mozib. All rights reserved.
 
-namespace DupeClear.Native;
+using DupeClear.Core.Models;
+
+namespace DupeClear.Core.Interfaces;
 
 public interface IFileService
 {

@@ -1,8 +1,7 @@
 ﻿// Copyright (C) 2026 Antik Mozib. All rights reserved.
 
-using DupeClear.Native;
+using DupeClear.Core.Interfaces;
 using System.ComponentModel;
-using System.IO;
 using System.Runtime.CompilerServices;
 
 namespace DupeClear.Core.Models;

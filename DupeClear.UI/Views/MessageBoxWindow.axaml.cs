@@ -3,7 +3,7 @@
 using Avalonia.Controls;
 using Avalonia.Input;
 using Avalonia.Threading;
-using DupeClear.Native;
+using DupeClear.Core.Interfaces;
 using DupeClear.UI.ViewModels;
 using System.Threading.Tasks;
 

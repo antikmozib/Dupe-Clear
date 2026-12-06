@@ -2,7 +2,7 @@
 
 using Avalonia.Data.Converters;
 using Avalonia.Media.Imaging;
-using DupeClear.Native;
+using DupeClear.Core.Models;
 using DupeClear.UI.Helpers;
 using System;
 using System.Collections.Concurrent;

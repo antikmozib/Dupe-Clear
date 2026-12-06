@@ -1,10 +1,8 @@
 ﻿// Copyright (C) 2026 Antik Mozib. All rights reserved.
 
+using DupeClear.Core.Interfaces;
 using DupeClear.Core.Models.Serializable;
-using DupeClear.Native;
-using System;
 using System.ComponentModel;
-using System.IO;
 using System.Runtime.CompilerServices;
 using System.Text.RegularExpressions;
 

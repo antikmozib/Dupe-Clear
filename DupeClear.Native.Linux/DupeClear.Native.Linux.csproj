@@ -5,6 +5,6 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
   <ItemGroup>
-    <ProjectReference Include="..\DupeClear.Native\DupeClear.Native.csproj" />
+    <ProjectReference Include="..\DupeClear.Core\DupeClear.Core.csproj" />
   </ItemGroup>
 </Project>

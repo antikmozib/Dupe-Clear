@@ -10,8 +10,4 @@
     <PackageReference Include="Serilog" Version="4.4.0" />
   </ItemGroup>
 
-  <ItemGroup>
-    <ProjectReference Include="..\DupeClear.Native\DupeClear.Native.csproj" />
-  </ItemGroup>
-
 </Project>

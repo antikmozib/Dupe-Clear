@@ -142,7 +142,13 @@ public partial class MainView : UserControl
 
     private void IncludedDirectoriesListBox_DragOver(object? sender, DragEventArgs e)
     {
-        if (e.DataTransfer.Contains(DataFormat.File) && e.DataTransfer.TryGetFiles().Any(x => Directory.Exists(x.Path.LocalPath)))
+        IStorageItem[]? files = null;
+        if (e.DataTransfer.Contains(DataFormat.File))
+        {
+            files = e.DataTransfer.TryGetFiles();
+        }
+
+        if (files != null && files.Any(x => Directory.Exists(x.Path.LocalPath)))
         {
             e.DragEffects = DragDropEffects.Copy;
         }
@@ -168,7 +174,13 @@ public partial class MainView : UserControl
 
     private void ExcludedDirectoriesListBox_DragOver(object? sender, DragEventArgs e)
     {
-        if (e.DataTransfer.Contains(DataFormat.File) && e.DataTransfer.TryGetFiles().Any(x => Directory.Exists(x.Path.LocalPath)))
+        IStorageItem[]? files = null;
+        if (e.DataTransfer.Contains(DataFormat.File))
+        {
+            files = e.DataTransfer.TryGetFiles();
+        }
+
+        if (files != null && files.Any(x => Directory.Exists(x.Path.LocalPath)))
         {
             e.DragEffects = DragDropEffects.Copy;
         }

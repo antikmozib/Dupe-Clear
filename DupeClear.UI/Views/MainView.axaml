@@ -1547,7 +1547,7 @@
 										<TextBox x:Name="LookForTextBox"
 												 VerticalAlignment="Stretch"
 												 VerticalContentAlignment="Center"
-												 Watermark="Look for..."
+												 PlaceholderText="Look for..."
 												 Text="{Binding FindWithinSearchResultsLookFor, Mode=TwoWay}">
 											<TextBox.KeyBindings>
 												<KeyBinding Gesture="Enter"

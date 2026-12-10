@@ -98,9 +98,9 @@ internal static class PreviewProvider
             Height = height
         };
 
-        var hr = ((IShellItemImageFactory)nativeShellItem).GetImage(nativeSize, options, out var hBitmap);
+        var hResult = ((IShellItemImageFactory)nativeShellItem).GetImage(nativeSize, options, out var hBitmap);
         Marshal.ReleaseComObject(nativeShellItem);
-        if (hr == HResult.Ok)
+        if (hResult == HResult.Ok)
         {
             return hBitmap;
         }

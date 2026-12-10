@@ -84,7 +84,7 @@ namespace DupeClear.Native.Windows
                         ext,
                         Shell32.FILE_ATTRIBUTE_NORMAL,
                         ref shfi,
-                        (uint)Marshal.SizeOf(typeof(Shell32.SHFILEINFO)),
+                        (uint)Marshal.SizeOf<Shell32.SHFILEINFO>(),
                         Shell32.SHGFI_FLAGS.SHGFI_USEFILEATTRIBUTES | Shell32.SHGFI_FLAGS.SHGFI_TYPENAME);
                     if (result != 0)
                     {
@@ -109,7 +109,7 @@ namespace DupeClear.Native.Windows
                         fileName,
                         ThumbnailSize,
                         ThumbnailSize,
-                        PreviewOption.BiggerSizeOk | PreviewOption.ThumbnailOnly)
+                        PreviewOption.ThumbnailOnly)
                     .ToPng();
 
                 return pngContents == null ? null : new FileImage($"preview:{fileName}", pngContents);

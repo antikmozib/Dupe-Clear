@@ -20,9 +20,9 @@ public static class Constants
 
     public const string SearchResultsFileExtension = ".dcxml";
 
-    public const string AppHomepage = @"https://mozib.io/dupeclear";
+    public const string AppHomepage = @"https://antikmozib.com/dupeclear";
 
-    public const string UpdateApiAddress = @"https://api.mozib.io/app-update/";
+    public const string UpdateApiAddress = @"https://api.antikmozib.com/app-update/";
 
     public const string UpdateApiAppId = "dupeclear";
 
